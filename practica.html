@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Practica | Aprende Español</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <style>
+        .contenedor {
+            max-width: 950px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        .actividad {
+            background: white;
+            padding: 22px;
+            margin: 22px 0;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #cccccc;
+        }
+
+        h1, h2 {
+            color: #1F4E79;
+        }
+
+        .pregunta {
+            background: #D9EAF7;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        button {
+            background: #1F4E79;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #163653;
+        }
+
+        input[type="radio"] {
+            margin: 10px;
+        }
+
+        #resultado {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+            color: #1F4E79;
+        }
+
+        .nota {
+            background: #E8F4EA;
+            padding: 15px;
+            border-left: 5px solid #39834A;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Aprende Español</h1>
+    <p>Practiquemos los signos de puntuación</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="signos.html">Signos de puntuación</a>
+    <a href="ejemplos.html">Ejemplos</a>
+    <a href="recursos.html">Recursos</a>
+    <a href="practica.html">Practica</a>
+</nav>
+
+<main class="contenedor">
+
+    <h1>¡Es momento de practicar!</h1>
+
+    <p>
+        En esta sección podrás demostrar tus conocimientos
+        sobre los signos de puntuación mediante diferentes
+        actividades interactivas.
+    </p>
+
+    <section class="actividad">
+        <h2>Objetivo de aprendizaje</h2>
+
+        <p>
+            Aplicar correctamente los signos de puntuación
+            en diferentes situaciones comunicativas,
+            reconociendo su función e importancia en
+            la producción de textos escritos.
+        </p>
+
+        <div class="nota">
+            <strong>Instrucciones:</strong>
+            Lee cuidadosamente cada pregunta y selecciona
+            la respuesta que consideres correcta.
+            Al finalizar, presiona el botón
+            "Calificar respuestas".
+        </div>
+    </section>
+
+    <form id="cuestionario">
+
+        <section class="actividad">
+            <h2>Actividad 1. Selección múltiple</h2>
+
+            <div class="pregunta">
+                <p><strong>1. ¿Cuál es la función principal del punto?</strong></p>
+
+                <label>
+                    <input type="radio" name="p1" value="a">
+                    Expresar sorpresa.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p1" value="b">
+                    Indicar el final de un enunciado.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p1" value="c">
+                    Formular preguntas.
+                </label>
+            </div>
+
+            <div class="pregunta">
+                <p><strong>2. ¿Qué signo se utiliza para separar elementos de una enumeración sencilla?</strong></p>
+
+                <label>
+                    <input type="radio" name="p2" value="a">
+                    La coma.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p2" value="b">
+                    El punto.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p2" value="c">
+                    Los signos de interrogación.
+                </label>
+            </div>
+
+            <div class="pregunta">
+                <p><strong>3. ¿Qué signos se utilizan para formular preguntas directas en español?</strong></p>
+
+                <label>
+                    <input type="radio" name="p3" value="a">
+                    ¡!
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p3" value="b">
+                    ( )
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p3" value="c">
+                    ¿?
+                </label>
+            </div>
+
+            <div class="pregunta">
+                <p><strong>4. ¿Qué signo permite expresar sorpresa, alegría o emoción?</strong></p>
+
+                <label>
+                    <input type="radio" name="p4" value="a">
+                    Los dos puntos.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p4" value="b">
+                    Los signos de exclamación.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p4" value="c">
+                    El punto y coma.
+                </label>
+            </div>
+
+            <div class="pregunta">
+                <p><strong>5. ¿Qué signo se utiliza para introducir una enumeración o explicación?</strong></p>
+
+                <label>
+                    <input type="radio" name="p5" value="a">
+                    Los dos puntos.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p5" value="b">
+                    La coma.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p5" value="c">
+                    El signo de interrogación.
+                </label>
+            </div>
+        </section>
+
+        <section class="actividad">
+            <h2>Actividad 2. Identifica el signo correcto</h2>
+
+            <div class="pregunta">
+                <p><strong>6. ¿Qué signo debe colocarse al final de esta oración?</strong></p>
+
+                <p>¡Qué hermoso día___</p>
+
+                <label>
+                    <input type="radio" name="p6" value="a">
+                    .
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p6" value="b">
+                    !
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p6" value="c">
+                    ?
+                </label>
+            </div>
+
+            <div class="pregunta">
+                <p><strong>7. ¿Cuál es la puntuación correcta?</strong></p>
+
+                <p>¿___Dónde está mi cuaderno___</p>
+
+                <label>
+                    <input type="radio" name="p7" value="a">
+                    ¿Dónde está mi cuaderno?
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p7" value="b">
+                    ¡Dónde está mi cuaderno!
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p7" value="c">
+                    Dónde está mi cuaderno.
+                </label>
+            </div>
+
+            <div class="pregunta">
+                <p><strong>8. Selecciona la oración que utiliza correctamente la coma.</strong></p>
+
+                <label>
+                    <input type="radio" name="p8" value="a">
+                    Compré pan leche, queso y huevos.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p8" value="b">
+                    Compré pan, leche, queso y huevos.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p8" value="c">
+                    Compré, pan leche queso y huevos.
+                </label>
+            </div>
+        </section>
+
+        <section class="actividad">
+            <h2>Actividad 3. Reflexiona y responde</h2>
+
+            <p><strong>9. ¿Por qué son importantes los signos de puntuación?</strong></p>
+
+            <label>
+                <input type="radio" name="p9" value="a">
+                Porque permiten comprender y organizar las ideas.
+            </label><br>
+
+            <label>
+                <input type="radio" name="p9" value="b">
+                Porque hacen que los textos sean más largos.
+            </label><br>
+
+            <label>
+                <input type="radio" name="p9" value="c">
+                Porque sustituyen todas las palabras.
+            </label>
+
+            <div class="pregunta">
+                <p><strong>10. ¿Qué signo representa una pausa mayor que la coma y menor que el punto?</strong></p>
+
+                <label>
+                    <input type="radio" name="p10" value="a">
+                    El punto y coma.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p10" value="b">
+                    Los dos puntos.
+                </label><br>
+
+                <label>
+                    <input type="radio" name="p10" value="c">
+                    El signo de exclamación.
+                </label>
+            </div>
+        </section>
+
+        <button type="button" onclick="calificar()">
+            Calificar respuestas
+        </button>
+
+        <button type="reset" onclick="limpiarResultado()">
+            Volver a intentar
+        </button>
+
+    </form>
+
+    <section class="actividad">
+        <h2>Resultado de tu evaluación</h2>
+
+        <p id="resultado" aria-live="polite">
+            Aquí aparecerá tu calificación.
+        </p>
+    </section>
+
+    <section class="actividad">
+        <h2>Actividad de producción escrita</h2>
+
+        <p>
+            Redacta un párrafo de cinco líneas sobre
+            la importancia de la lectura. Utiliza al menos
+            cuatro signos de puntuación diferentes.
+        </p>
+
+        <p>
+            Esta actividad debe realizarse en tu cuaderno
+            y compartirse con tu docente para recibir
+            retroalimentación.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Aprende Español | Practica y mejora tu escritura</p>
+</footer>
+
+<script>
+function calificar() {
+
+    const respuestas = {
+        p1: "b",
+        p2: "a",
+        p3: "c",
+        p4: "b",
+        p5: "a",
+        p6: "b",
+        p7: "a",
+        p8: "b",
+        p9: "a",
+        p10: "a"
+    };
+
+    let puntos = 0;
+    let contestadas = 0;
+
+    for (let pregunta in respuestas) {
+
+        let seleccion = document.querySelector(
+            'input[name="' + pregunta + '"]:checked'
+        );
+
+        if (seleccion) {
+            contestadas++;
+
+            if (seleccion.value === respuestas[pregunta]) {
+                puntos++;
+            }
+        }
+    }
+
+    let resultado = document.getElementById("resultado");
+
+    if (contestadas < 10) {
+        resultado.innerHTML =
+            "Has respondido " + contestadas +
+            " de 10 preguntas. Completa todas las preguntas para conocer tu resultado.";
+        return;
+    }
+
+    let porcentaje = puntos * 10;
+
+    let mensaje = "";
+
+    if (puntos >= 9) {
+        mensaje = "¡Excelente trabajo! Dominas muy bien los signos de puntuación.";
+    } else if (puntos >= 7) {
+        mensaje = "¡Muy bien! Tienes buenos conocimientos. Sigue practicando.";
+    } else if (puntos >= 5) {
+        mensaje = "Buen esfuerzo. Te recomendamos repasar los contenidos.";
+    } else {
+        mensaje = "Continúa estudiando y vuelve a intentarlo. ¡Tú puedes!";
+    }
+
+    resultado.innerHTML =
+        "Obtuviste " + puntos + " de 10 puntos (" +
+        porcentaje + "%).<br>" + mensaje;
+}
+
+function limpiarResultado() {
+    document.getElementById("resultado").innerHTML =
+        "Aquí aparecerá tu calificación.";
+}
+</script>
+
+</body>
+</html>
